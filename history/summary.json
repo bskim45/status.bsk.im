@@ -11,9 +11,9 @@
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 231,
-    "timeDay": 150,
-    "timeWeek": 282,
-    "timeMonth": 277,
+    "timeDay": 205,
+    "timeWeek": 270,
+    "timeMonth": 279,
     "timeYear": 225,
     "dailyMinutesDown": {}
   },
@@ -23,16 +23,16 @@
     "icon": "https://icons.duckduckgo.com/ip3/blog.bsk.im.ico",
     "slug": "blog-bsk-im",
     "status": "up",
-    "uptime": "81.79%",
+    "uptime": "81.80%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "64.12%",
-    "time": 567,
-    "timeDay": 1495,
-    "timeWeek": 1052,
-    "timeMonth": 1253,
-    "timeYear": 683,
+    "uptimeYear": "64.39%",
+    "time": 570,
+    "timeDay": 1485,
+    "timeWeek": 1131,
+    "timeMonth": 1271,
+    "timeYear": 687,
     "dailyMinutesDown": {
       "2026-05-06": 1396,
       "2026-05-05": 1440,
@@ -162,8 +162,7 @@
       "2026-01-01": 1440,
       "2025-12-31": 1440,
       "2025-12-30": 1440,
-      "2025-12-29": 1440,
-      "2025-12-28": 1440
+      "2025-12-29": 1440
     }
   }
 ]
